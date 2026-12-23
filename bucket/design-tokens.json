@@ -1,16 +1,16 @@
 {
-  "version": "0.1.1",
+  "version": "0.2.0",
   "description": "Generate CSS, Tailwind, Bootstrap, MUI, Chakra, PrimeNG, Fluent, MudBlazor and other themes and code from W3C design tokens.",
   "homepage": "https://github.com/masonlab-one/design-tokens",
   "license": "MIT|Apache-2.0",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/masonlab-one/design-tokens/releases/download/v0.1.1/design-tokens-0.1.1-win-x64.zip",
-      "hash": "1df4b3fb386450492db509af62a3e8f734793ebdfbfc7948340e5dcff347e9ab"
+      "url": "https://github.com/masonlab-one/design-tokens/releases/download/v0.2.0/design-tokens-0.2.0-win-x64.zip",
+      "hash": "f73a60b6f46c4e0407f8d3cdb8be3d5d0a5fe86e29d514a388bac8768cb92c00"
     },
     "arm64": {
-      "url": "https://github.com/masonlab-one/design-tokens/releases/download/v0.1.1/design-tokens-0.1.1-win-arm64.zip",
-      "hash": "c003816ca93e6d618d0c96bacc0e62705938633b487f172f3b0f88b37125d83f"
+      "url": "https://github.com/masonlab-one/design-tokens/releases/download/v0.2.0/design-tokens-0.2.0-win-arm64.zip",
+      "hash": "c347ef9060560e88ed418a0f45581cc7d1053c1939c64f2a62ea70e0acc3b44b"
     }
   },
   "bin": "design-tokens.exe",
